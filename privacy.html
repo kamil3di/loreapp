@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lore: Privacy</title>
+<meta name="description" content="What Lore does with your photos, tickets and trips.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Display; src: url(ArchivoCondensed-ExtraBold.ttf); font-display: swap }
+* { box-sizing: border-box }
+body { margin: 0; padding: 32px 20px 64px; background: #EEF0F3; color: #1F2430;
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif }
+main { max-width: 640px; margin: 0 auto }
+img { display: block; width: 88px; height: auto }
+h1, h2 { font-family: Display, sans-serif; font-weight: 400; letter-spacing: .2px; line-height: 1.1 }
+h1 { font-size: 40px; margin: 24px 0 4px }
+h2 { font-size: 24px; margin: 32px 0 8px }
+p { margin: 0 0 12px }
+a { color: #0F5C63 }
+.updated { color: #5A6070; font-size: 15px }
+</style>
+</head>
+<body>
+<main>
+<img src="logo.png" alt="Lore">
+<h1>Privacy</h1>
+<p class="updated">Updated 27 December 2026</p>
+<section>
+<h2>In short</h2>
+<p>Your photos, tickets, trips and walks stay on your iPhone. Lore has no ads and no tracking.</p>
+<p>Lore uses AI to recognise buildings, answer questions about them and plan walks. For that it sends a photo or a short text to Google's Gemini, only after you allow it and only when you use one of those features.</p>
+</section>
+<section>
+<h2>What stays on your iPhone</h2>
+<p>Tickets, photos you keep, where and when they were taken, trips, trip guides, stories, saved walks, the walk you are on, your questions about buildings with their answers, and the name on your season ticket if you add one. Deleting the app deletes them. They are part of your iPhone's own backup if you have one.</p>
+</section>
+<section>
+<h2>What goes to the AI</h2>
+<p>Identifying a building: a smaller copy of the photo, without the place and time saved in it.</p>
+<p>Asking about a building: your question, the ones you asked about it before with their answers, and the building's name and city. Please leave personal things out of your questions.</p>
+<p>Planning a walk: the city, how long and what you are in the mood for, roughly where the walk starts and ends (to about 100 metres), and the historic places and places to eat around there.</p>
+<p>Making a story: a photo, only when your iPhone can't find the building in it or it has no name.</p>
+<p>Writing a trip guide: the dates of the trip and the names, locations and history of its places.</p>
+<p>This goes through Lore's server, which passes it on to Google's Gemini and doesn't keep it. Google handles it under its Gemini API terms.</p>
+</section>
+<section>
+<h2>What Lore's server keeps</h2>
+<p>A random ID for your app, not your name or email, with the internet (IP) address it signed in from. And a line for each AI request: when, what kind, which model, how long it took and how large it was. Never the photo, the text or your questions.</p>
+<p>It is used to limit how much one app can ask for and to see what the AI costs. The server is in Ireland and run by Supabase, which also keeps its own technical logs for a short time.</p>
+</section>
+<section>
+<h2>Maps and places</h2>
+<p>To find historic places around you or the part of the map you are looking at, Lore's server gets the spot rounded to about 500 metres, without your ID. If you have allowed location, this also happens when you open the app, so that the places are ready. It keeps a list of places for each area, not who asked. When it can't answer, your iPhone asks Wikipedia and its sister site Wikidata itself, with the same rounded spot. Apple Maps is asked too. When you let Lore find places in your photos, your iPhone reads where they were taken; the photos and their exact places stay on it, and the server gets only such rounded spots, at most 12. A story from your photos asks Apple which city they were taken in, and the city, hotel or address you type for a walk goes to Apple to find where it is. Directions open in Apple Maps or Google Maps when you tap them.</p>
+<p>When you follow a walk in Lore, Apple gets the points between which it looks up the way on foot. Lore looks where you are only while it is open. Your iPhone itself notices when you come near a stop, to tell you so; that place goes nowhere, and Lore keeps no record of the way you walked.</p>
+<p>The photos of these places come straight from Wikimedia Commons, Wikipedia's photo library, which sees your internet address as any website does. To answer a question about a building, Lore's server reads its Wikipedia article; Wikipedia learns which building, not who is asking. When the article doesn't say, the AI may answer from its own memory, and Lore marks that. For the photos and the sentence next to them, Lore's server is told which places are on the map, not who is looking.</p>
+</section>
+<section>
+<h2>Your choices</h2>
+<p>Turn the AI off in Settings at any time. Your tickets, trips and the map keep working.</p>
+<p>Delete Server Records in Settings removes your ID, its IP address and every line kept with it.</p>
+<p>Camera, photos, location and notifications can be turned off in the iPhone's Settings.</p>
+<p>Lore's AI features are for people aged 18 and over.</p>
+</section>
+<section>
+<h2>Questions</h2>
+<p>Write to <a href="mailto:loreapp.contact@gmail.com">loreapp.contact@gmail.com</a>.</p>
+</section>
+<p><a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a></p>
+</main>
+</body>
+</html>
